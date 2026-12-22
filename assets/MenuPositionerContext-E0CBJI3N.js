@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{n}from"./iframe-BByblYp-.js";import{Hr as r,Ur as i}from"./overlay-shell-COR1RfKa.js";function a(){let e=o.useContext(s);if(e===void 0)throw Error(r(33));return e}var o,s;function c(){return(c=t((()=>{i(),o=e(n(),1),s=o.createContext(void 0)})))()}export{c as n,a as r,s as t};

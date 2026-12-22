@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./Wordmark-Cl-PMwNk.js";var r,i,a,o;function s(){return(s=e((()=>{t(),r={title:`Components/Wordmark`,component:n,args:{name:`Shopper`,href:`#`}},i={},a={args:{name:`Fjord Web`,mark:`fjord.`}},o=[`Default`,`OwnLetters`]})))()}s();export{i as Default,a as OwnLetters,o as __namedExportsOrder,r as default};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{Jt as t,Yt as n}from"./overlay-shell-COR1RfKa.js";function r(e){return n(e,`base-ui`)}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};

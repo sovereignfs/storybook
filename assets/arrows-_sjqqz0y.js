@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t,n,r=!1){if(e.altKey||e.ctrlKey||e.metaKey||n===0)return;let{key:i}=e;if(i===`ArrowRight`||r&&i===`ArrowDown`)return(t+1)%n;if(i===`ArrowLeft`||r&&i===`ArrowUp`)return(t-1+n)%n;if(i===`Home`)return 0;if(i===`End`)return n-1}function n(){return(n=e((()=>{})))()}export{n,t};

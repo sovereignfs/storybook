@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t;function n(){return(n=e((()=>{t=`ui:[scrollbar-width:thin] ui:[scrollbar-color:var(--sv-color-border-strong)_transparent]`})))()}export{t as n,n as t};

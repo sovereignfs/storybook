@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n;function r(){return(r=e((()=>{t=`data-composite-item-active`,n=`data-base-ui-composite-root`})))()}export{n,r,t};
